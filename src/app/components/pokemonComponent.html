@@ -1,0 +1,10 @@
+<div>
+  <h2>Pokémon List</h2>
+  <ul>
+    @for(pokemon of pokemonList; track pokemon.id) {
+        <div>
+                <li>Name: {{ pokemon.name }}<br>Type: {{ pokemon.type }}<br>Force: {{ pokemon.force }} </li><br><br>
+        </div>
+    }
+  </ul>
+</div>
